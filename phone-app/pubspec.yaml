@@ -1,0 +1,26 @@
+name: gyro_remote_control
+version: 0.1.0
+description: 'Gyroscope-based remote control with Flutter phone app and Python daemon'
+authors:
+  - name: Project Team
+    email: team@example.com
+
+environment:
+  sdk: flutter:3.19.6
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+    - family: Material Icons
+      fonts:
+        - asset: fonts/MaterialIcons-Regular.ttf
